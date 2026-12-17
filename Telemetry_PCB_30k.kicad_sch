@@ -2,9 +2,147 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid 075716be-1628-444f-8676-1ff11e7b3ad2)
+	(uuid "075716be-1628-444f-8676-1ff11e7b3ad2")
 	(paper "A4")
 	(lib_symbols)
+	(sheet
+		(at 38.1 38.1)
+		(size 54.61 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "30cc1ffc-666b-492e-b89f-79874f286fe3")
+		(property "Sheetname" "Power Regulation"
+			(at 38.1 37.3884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_reg.kicad_sch"
+			(at 38.1 67.8946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Telemetry_PCB_30k"
+				(path "/075716be-1628-444f-8676-1ff11e7b3ad2"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 119.38 73.66)
+		(size 52.07 49.53)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5c1e5863-d3f6-4a14-9cea-254b213e155b")
+		(property "Sheetname" "MCU"
+			(at 119.38 72.9484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU.kicad_sch"
+			(at 119.38 123.7746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Telemetry_PCB_30k"
+				(path "/075716be-1628-444f-8676-1ff11e7b3ad2"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 204.47 38.1)
+		(size 54.61 33.02)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7dd9fc77-f404-4ab2-a4c9-4b941acaca81")
+		(property "Sheetname" "Radio"
+			(at 204.47 37.3884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "radio.kicad_sch"
+			(at 204.47 71.7046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Telemetry_PCB_30k"
+				(path "/075716be-1628-444f-8676-1ff11e7b3ad2"
+					(page "4")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")
